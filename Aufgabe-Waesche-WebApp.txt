@@ -1,0 +1,27 @@
+Problemstellung
+Im Haushalt gibt es aktuell 3 personen
+1-2 personen stellen gewaschene wäsche für alle in wäschekörben unsortiert bereit
+Die eigene Wäsche muss von jedem Einzelnen aus den wäschekörben aussortiert und selbst in die eigenen schänke wegsortiert werden. 
+Damit die bereitgestellten wäschekörbe nicht überlaufen muss dies regelmässig passieren.
+
+Ziel
+Jeder sollte mitbekommen, wenn neue wäsche vorhanden ist
+Jeder muss bestätigen, wenn er wäsche wegsortiert hat
+Damit gibt es zumindest den status für jeden einzelnen neue wäsche da, bitte wegsortieren, welchen jeder einzelne quitieren muss
+Jeder wird über neue wäsche per mail informiert
+
+
+Rahmen
+Es soll sich um eine reine webapp handeln, an der man sich registrieren muss
+- Name, mail, passwort
+Die webapp sollte verschiende endpunkte besitzen (bsp. Übersicht über alle infos (auch ohne anmeldung möglich), wäsche neu, wäsche gemacht)
+Die WebApp wird überwiegend vom Handy genutzt
+Wäsche neu und wäsche gemacht, sollten max ein klick sein)
+
+Aufgabe
+Entwickle eine Web Apllication, welche im OCI Container (inkl. Dockerfile) auf einem synology NAS laufen soll. Adressierung wird die Applikation über eine Subdomain; d.h. es kann der rootContext / verwendet werden
+- Der Container soll Parametrisierbar (Mailer, etc) sein und seinen State(Datenbank o.ä.) durch einen externen Mountpunkt erhalten.
+Führe einen Dialog mit mir und mache Vorschläge für die Lösung, sodass wir gemeinsam das Ergebnis entwickeln.
+Zu wählende Programmiersprache, sowie Designelemente  
+
+
